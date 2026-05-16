@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Преміум курс з арбітражу трафіка: Gambling, Nutra, Crypto, Facebook та UAC. Практика, аналітика, автоматизація та менторство."
+    />
+    <title>Арбітраж Трафіка 2.0 | Premium Traffic Course</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="traffic-canvas" aria-hidden="true"></canvas>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#hero" aria-label="Traffic 2.0">
+        <span class="brand-mark">T2</span>
+        <span>TM Traffic 2.0</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Головна навігація">
+        <a href="#verticals">Вертикалі</a>
+        <a href="#profit">Калькулятор</a>
+        <a href="#program">Програма</a>
+        <a href="#pricing">Тарифи</a>
+        <a href="#experts">Експерти</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="header-cta" href="#pricing">Обрати тариф</a>
+    </header>
+
+    <main>
+      <section id="hero" class="hero section-shell">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            Новий потік: 12 місць
+          </div>
+          <h1>Арбітраж 2.0: від $0 до $10K+ на місяць</h1>
+          <p>
+            Практичний курс з актуальними зв’язками у Gambling, Nutra та Crypto. Facebook + UAC. Без води тільки те, що працює зараз.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#pricing">
+              <span>Обрати свій тариф</span>
+              <span class="button-icon">↗</span>
+            </a>
+            <a class="button ghost" href="#program">Дивитися програму</a>
+          </div>
+          <div class="hero-metrics" aria-label="Ключові показники курсу">
+           <div>
+    <strong>$18M+</strong>
+    <span>керований спенд</span>
+  </div>
+
+  <div>
+    <strong>7</strong>
+    <span>практичних модулів</span>
+  </div>
+
+  <div>
+    <strong>1240+</strong>
+    <span>студентів</span>
+  </div>
+
+  <div>
+    <strong>24/7</strong>
+    <span>підтримка PRO/VIP</span>
+  </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Live dashboard партнерської програми">
+          <div class="holo-card tracker-card affiliate-dashboard">
+            <div class="dashboard-title">
+              <div>
+                <span>Affiliate Command Center</span>
+                <strong>TM Traffic</strong>
+              </div>
+              <em>LIVE</em>
+            </div>
+            <div class="revenue-strip">
+              <span>Дохід сьогодні</span>
+              <strong data-live-revenue>$22,180</strong>
+              <small data-live-delta>+ $128 за останні 10 сек</small>
+            </div>
+            <div class="dashboard-stats">
+              <div>
+                <span>Spend</span>
+                <strong data-live-spend>$17,260</strong>
+              </div>
+              <div>
+                <span>Profit</span>
+                <strong data-live-profit>$24,920</strong>
+              </div>
+              <div>
+                <span>ROI</span>
+                <strong data-live-roi>144%</strong>
+              </div>
+            </div>
+            <div class="offer-table" aria-label="Активні офери">
+              <div class="offer-row offer-head">
+                <span>Offer</span>
+                <span>Source</span>
+                <span>CR</span>
+                <span>Profit</span>
+              </div>
+              <div class="offer-row">
+                <span>Casino PWA</span>
+                <span>FB</span>
+                <span data-live-cr>7.8%</span>
+                <strong data-live-row-profit>$9,420</strong>
+              </div>
+              <div class="offer-row">
+                <span>Nutra COD</span>
+                <span>UAC</span>
+                <span>4.1%</span>
+                <strong>$6,880</strong>
+              </div>
+              <div class="offer-row">
+                <span>Crypto Lead</span>
+                <span>FB</span>
+                <span>5.4%</span>
+                <strong>$8,620</strong>
+              </div>
+            </div>
+            <div class="profit-wave" aria-hidden="true">
+              <span style="--h: 42%"></span>
+              <span style="--h: 58%"></span>
+              <span style="--h: 35%"></span>
+              <span style="--h: 76%"></span>
+              <span style="--h: 62%"></span>
+              <span style="--h: 88%"></span>
+              <span style="--h: 71%"></span>
+              <span style="--h: 92%"></span>
+            </div>
+          </div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="floating-chip chip-a">Gambling</div>
+          <div class="floating-chip chip-b">Nutra</div>
+          <div class="floating-chip chip-c">Crypto</div>
+        </div>
+      </section>
+
+      <section id="profit" class="profit-calculator section-shell">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Profit simulator</span>
+          <h2>Розрахуй свій потенційний профіт</h2>
+          <p>
+            Вкажи свій денний бюджет, кількість днів заливу та очікуваний ROI - калькулятор покаже реальний прибуток.
+          </p>
+        </div>
+        <div class="calculator-shell reveal">
+          <form class="calculator-controls" data-profit-calculator>
+            <label>
+              Бюджет / день, $
+              <input type="range" min="10" max="10000" step="10" value="500" name="budget" />
+              <input type="number" min="10" max="10000" step="10" value="500" data-number-for="budget" />
+            </label>
+            <label>
+              Днів заливу / місяць
+              <input type="range" min="1" max="31" step="1" value="20" name="days" />
+              <input type="number" min="1" max="31" step="1" value="20" data-number-for="days" />
+            </label>
+            <label>
+              ROI, %
+              <input type="range" min="40" max="400" step="5" value="120" name="roi" />
+              <input type="number" min="40" max="400" step="5" value="120" data-number-for="roi" />
+            </label>
+          </form>
+          <div class="calculator-output">
+            <div class="output-main">
+              <span>Профіт за вибраний період</span>
+              <strong data-calc-profit>$0</strong>
+              <small data-calc-status>ROI модель готова до масштабування</small>
+            </div>
+            <div class="output-grid">
+              <div><span>Profit / день</span><strong data-calc-daily-profit>$0</strong></div>
+              <div><span>Profit / весь період</span><strong data-calc-period-profit>$0</strong></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="audience section-shell">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Для кого</span>
+          <h2>Від новачка до команди - знайди свій рівень</h2>
+          <p>
+           Незалежно від твого досвіду та бюджету - тут є робоча система саме для тебе.
+          </p>
+        </div>
+        <div class="audience-grid">
+          <article class="persona-card reveal">
+           <span class="persona-icon">👶 01</span>
+            <h3>Новачки</h3>
+            <p>
+              Хочеш зайти в арбітраж з нуля?
+               Отримаєш покрокову систему, щоб не злити перший бюджет і швидко вийти в плюс.
+            </p>
+          </article>
+          <article class="persona-card reveal">
+            <span class="persona-icon">💻 02</span>
+            <h3>Діючі арбітражники</h3>
+            <p>
+              Втомився від хаосу і нестабільного ROI? 
+              Навчимо системному підходу, оптимізації та масштабу.
+            </p>
+          </article>
+          <article class="persona-card reveal">
+           <span class="persona-icon">🚀 03</span>
+            <h3>Інвестори та команди</h3>
+            <p>
+              Інвестори та команди
+Хочеш побудувати стабільну команду або департамент? 
+Даємо процеси, онбординг, контроль метрик та модель зростання.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="verticals" class="verticals section-shell">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Матчастина</span>
+          <h2>Gambling, Nutra, Crypto  одна система, яка працює</h2>
+        </div>
+
+        <div class="tabs reveal">
+          <div class="tab-list" role="tablist" aria-label="Вертикалі">
+            <button class="tab-button active" role="tab" aria-selected="true" data-tab="gambling">
+              Gambling
+            </button>
+            <button class="tab-button" role="tab" aria-selected="false" data-tab="nutra">
+              Nutra
+            </button>
+            <button class="tab-button" role="tab" aria-selected="false" data-tab="crypto">
+              Crypto
+            </button>
+          </div>
+          <div class="tab-panel active" id="gambling" role="tabpanel">
+            <div>
+              <h3>Gambling: PWA, iOS та high-volume трафік</h3>
+              <p>
+                Розбираємо актуальні офери, PWA/iOS-воронки, креативні підходи, ризик-менеджмент і роботу з ROI 100%+.
+              </p>
+            </div>
+            <ul>
+              <li>Медіабаєрський сетап і карта тестів</li>
+              <li>Креативи, pre-landing та аналітика конверсій</li>
+              <li>Масштабування без втрати контролю над юніт-економікою</li>
+            </ul>
+          </div>
+          <div class="tab-panel" id="nutra" role="tabpanel" hidden>
+            <div>
+              <h3>Nutra: локальні зв'язки та операційна дисципліна</h3>
+              <p>
+                Вчимо працювати з гео, call-центрами, approve rate, лендами та локалізацією креативів. Фокус на стабільності та контролі якості.
+              </p>
+            </div>
+            <ul>
+              <li>Вибір офера, гео та прогноз маржинальності</li>
+              <li>Передача даних у CRM та контроль якості заявок</li>
+              <li>Сценарії оптимізації після перших тестів</li>
+            </ul>
+          </div>
+          <div class="tab-panel" id="crypto" role="tabpanel" hidden>
+            <div>
+              <h3>Crypto: high-ticket психологія та прогрів</h3>
+              <p>
+                Фокус на довірі, прогріві, сегментації та комунікації з лідом. Розбираємо воронки з високим чеком та контроль економіки на кожному етапі.
+              </p>
+            </div>
+            <ul>
+              <li>Креативні кути для різних рівнів обізнаності</li>
+              <li>Лендінги, квізи та аналітика поведінки користувача</li>
+              <li>Контроль лідів, sales handoff та фінальна економіка</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="source-row">
+          <article class="source-card reveal">
+            <span>Facebook</span>
+            <h3> BM, акаунти, автоматизація та стабільний запуск</h3>
+            <p>
+              Побудова робочої інфраструктури, фарм акаунтів, робота з BM, тестовими матрицями, структура кампаній, правила прогріву, зупинки та масштабування без банів.
+            </p>
+          </article>
+          <article class="source-card reveal">
+            <span>UAC</span>
+            <h3>Google App Campaigns на великих об’ємах</h3>
+            <p>
+              Оптимізація під App Campaigns, робота з сигналами, широкими аудиторіями, бюджетами та автоматизацією. Як стабільно лити великі об’єми без хаосу та різких просідань.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="program" class="program section-shell">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Roadmap</span>
+          <h2>Програма курсу: від нуля до стабільного прибутку</h2>
+        </div>
+        <div class="accordion reveal" data-accordion>
+          <article class="module open">
+            <button aria-expanded="true">
+              <span>Модуль 1</span>
+              Фундамент арбітражу та аналітика
+            </button>
+            <div class="module-content">
+              <p>Терміни, економіка, метрики, P&L, логіка тестування</p>
+            </div>
+          </article>
+          <article class="module">
+            <button aria-expanded="false">
+              <span>Модуль 2</span>
+              Технічна підготовка
+            </button>
+            <div class="module-content">
+              <p>Домени, хостинг, трекери, проксі</p>
+            </div>
+          </article>
+          <article class="module">
+            <button aria-expanded="false">
+              <span>Модуль 3</span>
+              Facebook: антидетекти, проксі, сетапи акаунтів
+            </button>
+            <div class="module-content">
+              <p>Підготовка середовища, BM, структура кампаній, правила тестів та масштабування.</p>
+            </div>
+          </article>
+          <article class="module">
+            <button aria-expanded="false">
+              <span>Модуль 4</span>
+              UAC: Google як джерело мільярдного трафіка
+            </button>
+            <div class="module-content">
+              <p>App campaigns, сигнали, креативні набори, оптимізація бюджетів і обсяги.</p>
+            </div>
+          </article>
+          <article class="module">
+            <button aria-expanded="false">
+              <span>Модуль 5</span>
+              Gambling, Nutra, Crypto: глибокий розбір
+            </button>
+            <div class="module-content">
+              <p>Офери, гео, воронки, ROI, апрув, ризики та сценарії росту по кожній вертикалі.</p>
+            </div>
+          </article>
+          <article class="module">
+            <button aria-expanded="false">
+              <span>Модуль 6</span>
+              Креативи та ШІ в арбітражі
+            </button>
+            <div class="module-content">
+              <p>Промпти, генерація креативних гіпотез, тестування, бібліотеки та автоматизація.</p>
+            </div>
+          </article>
+          <article class="module">
+            <button aria-expanded="false">
+              <span>Модуль 10 </span>
+              Масштабування, команда та аналітика
+            </button>
+            <div class="module-content">
+              <p>Найм, SOP, контроль витрат, щотижневі звіти, dashboard і менеджмент команди.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="pricing" class="pricing section-shell">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Тарифи</span>
+          <h2>Обери формат, який підходить саме під тебе</h2>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <div class="price-head">
+              <span>Starter</span>
+              <strong>$299</strong>
+            </div>
+            <ul>
+              <li>Доступ до 5 модулів</li>
+              <li>Записи лекцій на 3 місяці</li>
+              <li>Загальний чат учасників</li>
+              <li>Базові домашні завдання</li>
+              <li>Шаблони та чек-листи</li>
+              <li>Оновлення матеріалів</li>
+              <li>Доступ до бібліотеки креативів (50+ прикладів)</li>
+            </ul>
+            <a class="button ghost full" href="#lead-form" data-plan="base">Купити «База»</a>
+          </article>
+
+          <article class="price-card featured reveal">
+            <div class="badge">Найпопулярніший</div>
+            <div class="price-head">
+              <span>PRO</span>
+              <strong>$499</strong>
+            </div>
+            <ul>
+             <li>Все з тарифу «База»</li>
+<li>Повний доступ до всіх 7 модулів курсу</li>
+<li>Закриті модулі по Crypto та UAC</li>
+<li>12+ актуальних розборів прибуткових зв’язок (з креативами, гео та ROI)</li>
+<li>Бібліотека робочих креативів 100+ прикладів</li>
+<li>База перевірених селлерів та приватних офферів</li>
+<li>Щотижневі Q&A + розбори ваших кампаній</li>
+<li>VIP-спільнота з кураторами та досвідченими арбітражниками</li>
+<li>Щомісячні оновлення актуальних зв’язок</li>
+<li>Доступ до матеріалів протягом 12 місяців</li>
+            </ul>
+            <a class="button primary full" href="#lead-form" data-plan="pro">Забрати «PRO»</a>
+          </article>
+
+          <article class="price-card vip reveal">
+            <div class="price-head">
+              <span>Mentorship</span>
+              <strong>$1999</strong>
+            </div>
+            <ul>
+              <li>Все з тарифу «PRO»</li>
+<li><strong>1-on-1 персональний менторинг зі спікером</strong></li>
+<li><strong>Спільний запуск твоєї першої прибуткової кампанії</strong></li>
+<li>Персональна стратегія під твій бюджет і вертикалі</li>
+<li>Особиста перевірка кампаній + оптимізація в реальному часі</li>
+<li>Безлімітний доступ до всіх матеріалів і оновлень</li>
+<li>Пріоритетна підтримка 24/7 від спікера</li>
+<li>Допомога у побудові команди та системного бізнесу</li>
+<li>Персональний план розвитку на 3-6 місяців</li>
+            </ul>
+            <a class="button gold full" href="#lead-form" data-plan="vip">Подати заявку</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="experts" class="experts section-shell">
+       
+      </section>
+
+      <section class="tech section-shell">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Маркетинг-тех</span>
+          <h2>Все, що потрібно для запуску та продажу</h2>
+        </div>
+        <div class="tech-grid">
+          <article class="tech-item reveal">
+            <h3>Оплати</h3>
+            <p>Підготовлені точки під Stripe, карткові платежі та crypto-processing.</p>
+          </article>
+          <article class="tech-item reveal">
+            <h3>CRM</h3>
+            <p>Форма заявки має структуру для передачі лідів у HubSpot, Zoho або webhook.</p>
+          </article>
+          <article class="tech-item reveal">
+            <h3>Аналітика</h3>
+            <p>Події на кліки тарифів, відкриття форми, submit та ініціацію checkout.</p>
+          </article>
+          <article class="tech-item reveal">
+            <h3>Захист</h3>
+            <p>Базовий no-copy режим для сторінки та рекомендація Vimeo/Wistia для уроків.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="lead-form" class="lead section-shell">
+        <div class="lead-card reveal">
+          <div>
+            <span class="section-kicker">Заявка</span>
+            <h2>Готовий стартувати? Заповни форму</h2>
+            <p>
+              Залиш контакти, і менеджер допоможе підібрати оптимальний тариф та формат запуску.
+            </p>
+          </div>
+          <form class="form" data-lead-form>
+            <label>
+              Ім'я
+              <input name="name" type="text" placeholder="Твоє ім'я" required />
+            </label>
+            <label>
+              Telegram
+              <input name="telegram" type="text" placeholder="@username" required />
+            </label>
+            <label>
+              Тариф
+              <select name="plan">
+                <option>PRO</option>
+                <option>База</option>
+                <option>Індивідуальний</option>
+              </select>
+            </label>
+            <button class="button primary full" type="submit">Забронювати місце</button>
+            <p class="form-note" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section id="faq" class="faq section-shell">
+        <div class="section-heading reveal">
+          <span class="section-kicker">FAQ</span>
+          <h2>Відповідаємо на головні питання</h2>
+        </div>
+        <div class="faq-list reveal">
+          <details open>
+            <summary>Який потрібен стартовий бюджет на тести?</summary>
+            <p>Рекомендовано від $100. Це оптимальна сума, щоб пройти практику і вийти на перший заробіток.</p>
+          </details>
+          <details>
+            <summary>Чи підійде курс, якщо я ніколи не працював з UAC?</summary>
+            <p>Так. Курс починається з бази. У тарифі PRO є повноцінний модуль по UAC з прикладами кампаній і налаштуваннями.</p>
+          </details>
+          <details>
+            <summary>Скільки часу діє доступ до матеріалів?</summary>
+            <p>У тарифі База - 3 місяці. У PRO - 12 місяців + всі оновлення. У MENTORSHIP - назавжди.</p>
+          </details>
+          <details>
+            <summary>Чи є розстрочка?</summary>
+            <p>Так. Після заявки менеджер запропонує зручні варіанти розстрочки.</p>
+          </details>
+          <details>
+  <summary>Чи є підтримка після покупки?</summary>
+  <p>Так. В базовому. У тарифі <strong>PRO</strong> ти отримуєш пріоритетну підтримку від кураторів (відповідь до 24 годин). У тарифі <strong>Персональний</strong> - пріоритет 24/7, включаючи можливість спілкування зі спікером.</p>
+</details>
+
+<details>
+  <summary>Як швидко я зможу запустити першу кампанію?</summary>
+  <p>Більшість студентів запускають перші тести вже на 4–7 день після старту. Якщо будеш проходити курс активно і виконувати завдання - реально вийти на перші запуски за 5–6 днів.</p>
+</details>
+
+<details>
+  <summary>Що входить у тариф Pro порівняно з Базою?</summary>
+  <p>У Pro ти отримуєш:</p>
+  <ul>
+    <li>Повний доступ до всіх 7 модулів</li>
+    <li>Закриті модулі по Crypto та UAC</li>
+    <li>12+ актуальних розборів зв’язок</li>
+    <li>Бібліотеку креативів 100+</li>
+    <li>Щотижневі Q&A + розбори кампаній</li>
+    <li>VIP-спільноту з кураторами</li>
+    <li>12 місяців доступу + щомісячні оновлення</li>
+  </ul>
+</details>
+
+
+
+<details>
+  <summary>Який середній результат студентів?</summary>
+  <p>Після проходження курсу більшість студентів виходять на стабільний плюс протягом 3–6 тижнів. Середній результат активних студентів - від $3 000 до $12 000+ чистого прибутку на місяць після 2–3 місяців роботи.</p>
+</details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Traffic 2.0</strong>
+        <span>Premium performance education</span>
+      </div>
+      <a href="#hero">Повернутися нагору</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
